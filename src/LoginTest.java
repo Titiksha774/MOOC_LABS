@@ -7,9 +7,8 @@ public class LoginTest {
     @Test
     public void loginTest() throws InterruptedException {
 
-        // Set correct ChromeDriver path
-        System.setProperty("webdriver.chrome.driver",
-        "C:\\Users\\titiksha raj pandey\\OneDrive\\Documents\\vs\\SEM6\\MOOC_LABS\\Lib\\chromedriver.exe");
+        // ChromeDriver path, relative to the project folder
+        System.setProperty("webdriver.chrome.driver", "lib/chromedriver.exe");
 
         WebDriver driver = new ChromeDriver();
 
